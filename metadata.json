@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Roopa Shahapur's Multispeciality Dental Clinic",
+  "description": "Multispeciality dental care and online appointment booking in Vijayapura, Karnataka, India. Call +91 94498 56474.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
