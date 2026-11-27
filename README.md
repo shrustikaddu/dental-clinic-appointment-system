@@ -1,20 +1,76 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# Dental Clinic Appointment System
 
-This contains everything you need to run your app locally.
+A modern, responsive appointment booking website for Dr. Roopa Shahapur's Multispeciality Dental Clinic.
 
-View your app in AI Studio: https://ai.studio/apps/01d80ca0-2741-4015-84cd-b6a67f0be37c
+## Features
 
-## Run Locally
+- Modern and responsive user interface
+- Dental services and clinic information
+- Online appointment booking
+- Appointment date and time selection
+- Contact and inquiry form
+- WhatsApp and Google Maps integration
+- Admin login and dashboard
+- Appointment confirmation and management
+- Appointment search and filtering
+- Supabase database integration
+- Row Level Security (RLS)
 
-**Prerequisites:**  Node.js
+## Technologies Used
 
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Supabase
+- HTML and CSS
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/shrustikaddu/dental-clinic-appointment-system.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd dental-clinic-appointment-system
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install --legacy-peer-deps
+   ```
+
+4. Configure your environment variables in `.env.local`:
+
+   ```env
+   VITE_SUPABASE_URL=your_supabase_project_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_publishable_key
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Database Setup
+
+Run the SQL script in `supabase/schema.sql` using the Supabase SQL Editor.
+
+## Security
+
+- Environment files are excluded from Git.
+- Supabase Row Level Security protects database records.
+- Never expose Supabase service-role keys in frontend code.
+
+## Project
+
+Dental Clinic Appointment System
+
+Developed as a web application project.
